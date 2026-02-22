@@ -3,9 +3,10 @@ import { UserCardComponent } from '../../../shared/components/user-card/user-car
 import { CommonModule } from '@angular/common';
 import { EmptyStateComponent } from '../../../shared/components/empty-state/empty-state.component';
 import { UserService } from '../../../core/services/user.service';
+import { ButtonModule } from 'primeng/button';
 @Component({
   selector: 'app-user-list',
-  imports: [CommonModule, UserCardComponent, EmptyStateComponent],
+  imports: [CommonModule, UserCardComponent, EmptyStateComponent, ButtonModule],
   templateUrl: './user-list.component.html',
   styleUrl: './user-list.component.scss',
 })

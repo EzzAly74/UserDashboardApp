@@ -81,4 +81,9 @@ export class UserPostsComponent implements OnInit {
   backTo() {
     this.router.navigate(['/users']);
   }
+
+  logout() {
+    localStorage.setItem('isLoggedIn', 'false');
+    this.router.navigate(['/users']);
+  }
 }

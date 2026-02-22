@@ -11,6 +11,8 @@ import { Router } from '@angular/router';
 })
 export class UserCardComponent {
   private readonly router = inject(Router);
+  isLoggedIn = localStorage.getItem('isLoggedIn');
+
   @Input() userData: User | null = {
     id: ' ',
     avatar: '',
@@ -25,7 +27,11 @@ export class UserCardComponent {
 
   navigateTo(userId: string | undefined) {
     if (userId) {
-      this.router.navigate(['/users', userId, 'posts']);
+      if (this.isLoggedIn == 'true') {
+        this.router.navigate(['/users', userId, 'posts']);
+      } else {
+        this.router.navigate(['/auth']);
+      }
     }
   }
 }
