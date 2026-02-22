@@ -12,6 +12,7 @@ import { SelectModule } from 'primeng/select';
 import { CommonModule } from '@angular/common';
 import { TableModule } from 'primeng/table';
 import { ButtonModule } from 'primeng/button';
+import { EmptyStateComponent } from '../../../shared/components/empty-state/empty-state.component';
 @Component({
   selector: 'app-user-posts',
   imports: [
@@ -24,6 +25,7 @@ import { ButtonModule } from 'primeng/button';
     SelectModule,
     HttpClientModule,
     CommonModule,
+    EmptyStateComponent,
     ButtonModule,
   ],
   templateUrl: './user-posts.component.html',

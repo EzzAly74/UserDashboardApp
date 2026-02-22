@@ -2,9 +2,10 @@ import { Component, inject, OnInit } from '@angular/core';
 import { UserService } from '../../services/user.service';
 import { UserCardComponent } from '../../../shared/components/user-card/user-card.component';
 import { CommonModule } from '@angular/common';
+import { EmptyStateComponent } from '../../../shared/components/empty-state/empty-state.component';
 @Component({
   selector: 'app-user-list',
-  imports: [CommonModule, UserCardComponent],
+  imports: [CommonModule, UserCardComponent, EmptyStateComponent],
   templateUrl: './user-list.component.html',
   styleUrl: './user-list.component.scss',
 })

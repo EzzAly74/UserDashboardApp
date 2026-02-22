@@ -1,5 +1,9 @@
 <div class="user-list-container">
-  <div class="user-wrapper" *ngFor="let user of users">
-    <app-user-card [userData]="user"></app-user-card>
-  </div>
+  @if (users.length > 0) {
+    <div class="user-wrapper" *ngFor="let user of users">
+      <app-user-card [userData]="user"></app-user-card>
+    </div>
+  } @else {
+    <app-empty-state></app-empty-state>
+  }
 </div>
