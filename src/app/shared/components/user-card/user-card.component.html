@@ -1,0 +1,36 @@
+<div class="user-container">
+  <div class="user-container mb-4 p-8 flex items-center justify-center">
+    <p-card [style]="{ width: '25rem', overflow: 'hidden' }">
+      <div class="user-avatar">
+        @if (userData?.avatar) {
+          <img
+            class="avatar-img"
+            [src]="userData?.avatar"
+            [alt]="userData?.name"
+          />
+        } @else {
+          <img class="avatar-img" src="images/avatar.jpg" alt="Avatar" />
+        }
+      </div>
+
+      <div class="user-data-info">
+        <h4>{{ userData?.name }}</h4>
+        <p>{{ userData?.email }}</p>
+        <p>{{ userData?.company?.name }}</p>
+      </div>
+
+      <div class="company-wrap">
+        {{ userData?.company?.catchPhrase }}
+      </div>
+
+      <div class="posts-link">
+        <p-button
+          (click)="navigateTo(userData?.id)"
+          label="View Posts"
+          class="w-full"
+          styleClass="w-full"
+        />
+      </div>
+    </p-card>
+  </div>
+</div>
