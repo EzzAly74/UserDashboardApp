@@ -1,8 +1,8 @@
 import { Component, inject, OnInit } from '@angular/core';
-import { UserService } from '../../services/user.service';
 import { UserCardComponent } from '../../../shared/components/user-card/user-card.component';
 import { CommonModule } from '@angular/common';
 import { EmptyStateComponent } from '../../../shared/components/empty-state/empty-state.component';
+import { UserService } from '../../../core/services/user.service';
 @Component({
   selector: 'app-user-list',
   imports: [CommonModule, UserCardComponent, EmptyStateComponent],
@@ -11,7 +11,6 @@ import { EmptyStateComponent } from '../../../shared/components/empty-state/empt
 })
 export class UserListComponent implements OnInit {
   private readonly userService = inject(UserService);
-
   users: any[] = [];
 
   ngOnInit() {
